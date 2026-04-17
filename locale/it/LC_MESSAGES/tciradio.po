@@ -1,0 +1,647 @@
+# Italian translations for tci-radio package.
+# Copyright (C) 2025 THE tci-radio'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the tci-radio package.
+# tci <tcicit@gmail.com>, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: tci-radio 2\n"
+"Report-Msgid-Bugs-To: deine-email@example.com\n"
+"POT-Creation-Date: 2025-05-15 14:09+0200\n"
+"PO-Revision-Date: 2024-05-13 16:30+0200\n"
+"Last-Translator: tci <tcicit@gmail.com>\n"
+"Language-Team: Italian <tp@lists.linux.it>\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: tci_radio.py:81 tci_radio.py:88 tci_radio.py:806 tci_radio.py:812
+msgid "Error"
+msgstr "Errore"
+
+#: tci_radio.py:82
+msgid "ttkbootstrap not found. Please install: pip install ttkbootstrap"
+msgstr ""
+"ttkbootstrap non trovato. Si prega di installare: pip install ttkbootstrap"
+
+#: tci_radio.py:89
+msgid "python-mpv not found. Please install: pip install python-mpv"
+msgstr "python-mpv non trovato. Si prega di installare: pip install python-mpv"
+
+#: tci_radio.py:89
+msgid "Dependency Error"
+msgstr "Errore di dipendenza"
+
+#: tci_radio.py:96
+msgid ""
+"WARNING: 'requests' module not found. Online station search is not "
+"available. Install with: pip install requests"
+msgstr ""
+"AVVISO: Modulo 'requests' non trovato. La ricerca di stazioni online non è "
+"disponibile. Installare con: pip install requests"
+
+#: tci_radio.py:128
+#, python-brace-format
+msgid "Note: Icon file not found at {path}. Default icon will be used."
+msgstr ""
+"Nota: File icona non trovato in {path}. Verrà utilizzata l'icona predefinita."
+
+#: tci_radio.py:132
+#, python-brace-format
+msgid "Error loading icon: {error}. Default icon will be used."
+msgstr ""
+"Errore durante il caricamento dell'icona: {error}. Verrà utilizzata l'icona "
+"predefinita."
+
+#: tci_radio.py:194
+msgid "Radio Stations"
+msgstr "Stazioni radio"
+
+#: tci_radio.py:207 tci_radio.py:228
+msgid "Add"
+msgstr "Aggiungi"
+
+#: tci_radio.py:210 tci_radio.py:231
+msgid "Edit"
+msgstr "Modifica"
+
+#: tci_radio.py:211 tci_radio.py:233
+msgid "Delete"
+msgstr "Elimina"
+
+#: tci_radio.py:216
+msgid "Schedule"
+msgstr "Programmazione"
+
+#: tci_radio.py:237
+msgid "Controls"
+msgstr "Controlli"
+
+#: tci_radio.py:239
+msgid "Start/Resume Schedule"
+msgstr "Avvia/Riprendi programmazione"
+
+#: tci_radio.py:242
+msgid "Play Selected Station Manually"
+msgstr "Riproduci stazione selezionata manualmente"
+
+#: tci_radio.py:245
+msgid "Stop Radio"
+msgstr "Ferma radio"
+
+#: tci_radio.py:248 tci_radio.py:311 tci_radio.py:987
+msgid "Exit"
+msgstr "Esci"
+
+#: tci_radio.py:254
+msgid "Volume:"
+msgstr "Volume:"
+
+#: tci_radio.py:268
+msgid "Recently Played"
+msgstr ""
+
+#: tci_radio.py:296
+msgid "Ready."
+msgstr "Pronto."
+
+#: tci_radio.py:307
+msgid "File"
+msgstr "File"
+
+#: tci_radio.py:309
+msgid "Search Online Stations..."
+msgstr "Cerca stazioni online..."
+
+#: tci_radio.py:315
+msgid "View"
+msgstr "Visualizza"
+
+#: tci_radio.py:317
+msgid "Theme"
+msgstr "Tema"
+
+#: tci_radio.py:327
+msgid "Language"
+msgstr ""
+
+#: tci_radio.py:336
+msgid "Help"
+msgstr "Aiuto"
+
+#: tci_radio.py:337
+msgid "Instructions"
+msgstr "Istruzioni"
+
+#: tci_radio.py:339 tci_radio.py:380
+#, python-brace-format
+msgid "About {0}"
+msgstr "Informazioni su {0}"
+
+#: tci_radio.py:363
+msgid "Copy Stream URL"
+msgstr ""
+
+#: tci_radio.py:364
+msgid "Stream URL copied."
+msgstr ""
+
+#: tci_radio.py:367
+msgid "Copy Homepage URL"
+msgstr ""
+
+#: tci_radio.py:368
+msgid "Homepage URL copied."
+msgstr ""
+
+#: tci_radio.py:372
+msgid "Open Website"
+msgstr ""
+
+#: tci_radio.py:386
+#, python-brace-format
+msgid "Could not load About text for language '{lang_code}'."
+msgstr ""
+
+#: tci_radio.py:387 tci_radio.py:398
+msgid "Error Loading Text"
+msgstr ""
+
+#: tci_radio.py:391
+msgid "Help / Instructions"
+msgstr "Aiuto / Istruzioni"
+
+#: tci_radio.py:397
+#, python-brace-format
+msgid "Could not load Help text for language '{lang_code}'."
+msgstr ""
+
+#: tci_radio.py:438 tci_radio.py:450
+msgid "English"
+msgstr ""
+
+#: tci_radio.py:447
+msgid "Deutsch"
+msgstr ""
+
+#: tci_radio.py:453
+msgid "Francais"
+msgstr ""
+
+#: tci_radio.py:456
+msgid "Italiano"
+msgstr ""
+
+#: tci_radio.py:482
+msgid ""
+"Language changed. Please restart the application for changes to take full "
+"effect."
+msgstr ""
+
+#: tci_radio.py:483
+msgid "Language Change"
+msgstr ""
+
+#: tci_radio.py:535
+#, python-brace-format
+msgid "Error reading {file}. Default values will be used."
+msgstr ""
+"Errore durante la lettura di {file}. Verranno utilizzati i valori "
+"predefiniti."
+
+#: tci_radio.py:537
+msgid "Configuration Error"
+msgstr "Errore di configurazione"
+
+#: tci_radio.py:573
+#, python-brace-format
+msgid ""
+"Could not save configuration to {file}.\n"
+"{error}"
+msgstr ""
+"Impossibile salvare la configurazione su {file}.\n"
+"{error}"
+
+#: tci_radio.py:575
+msgid "Save Error"
+msgstr "Errore di salvataggio"
+
+#: tci_radio.py:584
+msgid "Add New Station"
+msgstr "Aggiungi nuova stazione"
+
+#: tci_radio.py:591 tci_radio.py:616 tci_radio.py:643
+#, python-brace-format
+msgid "A station named '{name}' already exists."
+msgstr "Una stazione chiamata '{name}' esiste già."
+
+#: tci_radio.py:593 tci_radio.py:618 tci_radio.py:645
+msgid "Already Exists"
+msgstr "Esiste già"
+
+#: tci_radio.py:603
+msgid ""
+"The 'requests' module is required for online search.\n"
+"Please install: pip install requests"
+msgstr ""
+"Il modulo 'requests' è necessario per la ricerca online.\n"
+"Si prega di installare: pip install requests"
+
+#: tci_radio.py:604 dialogs.py:400
+msgid "Module Missing"
+msgstr "Modulo mancante"
+
+#: tci_radio.py:635
+msgid "Edit Station"
+msgstr "Modifica stazione"
+
+#: tci_radio.py:671
+#, python-brace-format
+msgid ""
+"Really delete station '{name}'?\n"
+"This will also remove all schedule entries for this station."
+msgstr ""
+"Eliminare veramente la stazione '{name}'?\n"
+"Questo rimuoverà anche tutte le voci di programmazione per questa stazione."
+
+#: tci_radio.py:673 tci_radio.py:766
+msgid "Confirm Delete"
+msgstr "Conferma eliminazione"
+
+#: tci_radio.py:697
+msgid "Please add radio stations first."
+msgstr "Si prega di aggiungere prima le stazioni radio."
+
+#: tci_radio.py:697 tci_radio.py:704 tci_radio.py:775
+msgid "No Stations"
+msgstr "Nessuna stazione"
+
+#: tci_radio.py:703
+msgid "No stations available for the schedule."
+msgstr "Nessuna stazione disponibile per la programmazione."
+
+#: tci_radio.py:708
+msgid "Add New Schedule Entry"
+msgstr "Aggiungi nuova voce di programmazione"
+
+#: tci_radio.py:730
+msgid "Error: Selection is not in sync with schedule data."
+msgstr ""
+"Errore: la selezione non è sincronizzata con i dati della programmazione."
+
+#: tci_radio.py:731
+msgid "Synchronization Error"
+msgstr "Errore di sincronizzazione"
+
+#: tci_radio.py:740
+msgid "Edit Schedule Entry"
+msgstr "Modifica voce di programmazione"
+
+#: tci_radio.py:763
+#, python-brace-format
+msgid "Really delete schedule entry '{entry}'?"
+msgstr "Eliminare veramente la voce di programmazione '{entry}'?"
+
+#: tci_radio.py:774
+msgid "No stations configured. Please add stations first."
+msgstr ""
+"Nessuna stazione configurata. Si prega di aggiungere prima le stazioni."
+
+#: tci_radio.py:778
+msgid "No schedule configured. No station can be started automatically."
+msgstr ""
+"Nessuna programmazione configurata. Nessuna stazione può essere avviata "
+"automaticamente."
+
+#: tci_radio.py:779
+msgid "No Schedule"
+msgstr "Nessuna programmazione"
+
+#: tci_radio.py:787
+#, python-brace-format
+msgid "Scheduled playback started with: {station}"
+msgstr "Riproduzione programmata avviata con: {station}"
+
+#: tci_radio.py:791
+msgid "No scheduled station for current time. Schedule is active."
+msgstr ""
+"Nessuna stazione programmata per l'ora corrente. La programmazione è attiva."
+
+#: tci_radio.py:800
+msgid "Please select a station from the list first."
+msgstr "Si prega di selezionare prima una stazione dall'elenco."
+
+#: tci_radio.py:800 dialogs.py:450
+msgid "No Selection"
+msgstr "Nessuna selezione"
+
+#: tci_radio.py:805
+#, fuzzy, python-brace-format
+msgid "Station data for '{name}' not found."
+msgstr "URL per la stazione '{name}' non trovato."
+
+#: tci_radio.py:811
+#, python-brace-format
+msgid "URL for station '{name}' not found."
+msgstr "URL per la stazione '{name}' non trovato."
+
+#: tci_radio.py:843
+msgid "Radio stopped. Scheduled playback is now inactive."
+msgstr "Radio fermata. La riproduzione programmata è ora inattiva."
+
+#: tci_radio.py:862
+msgid "WARNING: Could not set initial sash position: {}"
+msgstr ""
+
+#: tci_radio.py:867
+#, python-brace-format
+msgid "Scheduler: Time for {station}, but scheduled playback is inactive."
+msgstr ""
+"Programmatore: È ora per {station}, ma la riproduzione programmata è "
+"inattiva."
+
+#: tci_radio.py:870
+#, python-brace-format
+msgid "Time for '{station}'. Press 'Start/Resume Schedule'."
+msgstr "È ora per '{station}'. Premere 'Avvia/Riprendi programmazione'."
+
+#: tci_radio.py:873
+#, python-brace-format
+msgid "Scheduler: Switching to {station}"
+msgstr "Programmatore: Passaggio a {station}"
+
+#: tci_radio.py:877
+#, python-brace-format
+msgid "Automatically started: {station}"
+msgstr "Avviato automaticamente: {station}"
+
+#: tci_radio.py:887
+msgid ""
+"INFO: apply_schedule_and_start_initial_station_safely: Application was "
+"already closed."
+msgstr ""
+"INFO: apply_schedule_and_start_initial_station_safely: L'applicazione era "
+"già chiusa."
+
+#: tci_radio.py:899
+#, python-brace-format
+msgid ""
+"WARNING: Station '{station}' in schedule not found in station list. Entry "
+"'{time} - {station}' will be skipped."
+msgstr ""
+"AVVISO: Stazione '{station}' nella programmazione non trovata nell'elenco "
+"delle stazioni. La voce '{time} - {station}' verrà saltata."
+
+#: tci_radio.py:921
+#, python-brace-format
+msgid ""
+"Invalid time format '{time}' for station '{station}'. Entry will be skipped."
+msgstr ""
+"Formato ora non valido '{time}' per la stazione '{station}'. La voce verrà "
+"saltata."
+
+#: tci_radio.py:927
+#, python-brace-format
+msgid ""
+"Error scheduling '{time}' for station '{station}': {error}. Entry will be "
+"skipped."
+msgstr ""
+"Errore durante la programmazione di '{time}' per la stazione '{station}': "
+"{error}. La voce verrà saltata."
+
+#: tci_radio.py:933
+#, python-brace-format
+msgid ""
+"Unexpected error processing schedule entry '{time} - {station}': {error}. "
+"Entry will be skipped."
+msgstr ""
+"Errore imprevisto durante l'elaborazione della voce di programmazione "
+"'{time} - {station}': {error}. La voce verrà saltata."
+
+#: tci_radio.py:943
+msgid ""
+"Some schedule entries could not be loaded due to errors:\n"
+"\n"
+msgstr ""
+"Alcune voci di programmazione non sono state caricate a causa di errori:\n"
+"\n"
+
+#: tci_radio.py:945
+msgid ""
+"\n"
+"\n"
+"Please correct these entries in the schedule editor."
+msgstr ""
+"\n"
+"\n"
+"Si prega di correggere queste voci nell'editor della programmazione."
+
+#: tci_radio.py:946
+msgid "Errors in Schedule"
+msgstr "Errori nella programmazione"
+
+#: tci_radio.py:952
+msgid "No stations configured."
+msgstr "Nessuna stazione configurata."
+
+#: tci_radio.py:955
+msgid "No schedule. Manual playback or schedule creation required."
+msgstr ""
+"Nessuna programmazione. È richiesta la riproduzione manuale o la creazione "
+"di una programmazione."
+
+#: tci_radio.py:958
+msgid "Schedule contains no valid entries. Please correct."
+msgstr "La programmazione non contiene voci valide. Si prega di correggere."
+
+#: tci_radio.py:961
+msgid ""
+"No valid schedule entries. Manual playback or schedule creation required."
+msgstr ""
+"Nessuna voce di programmazione valida. È richiesta la riproduzione manuale o "
+"la creazione di una programmazione."
+
+#: tci_radio.py:966
+#, python-brace-format
+msgid "Ready. '{station}' would play. Press 'Start/Resume Schedule'."
+msgstr ""
+"Pronto. '{station}' verrebbe riprodotta. Premere 'Avvia/Riprendi "
+"programmazione'."
+
+#: tci_radio.py:969
+msgid "Schedule loaded. Press 'Start/Resume Schedule'."
+msgstr "Programmazione caricata. Premere 'Avvia/Riprendi programmazione'."
+
+#: tci_radio.py:976
+msgid "Scheduler thread terminated."
+msgstr "Thread del programmatore terminato."
+
+#: tci_radio.py:984
+msgid "Scheduler thread started."
+msgstr "Thread del programmatore avviato."
+
+#: tci_radio.py:987
+msgid "Do you really want to exit the radio?"
+msgstr "Vuoi davvero uscire dalla radio?"
+
+#: dialogs.py:107
+msgid "Name:"
+msgstr ""
+
+#: dialogs.py:113
+msgid "URL:"
+msgstr ""
+
+#: dialogs.py:119
+msgid "Homepage URL (optional):"
+msgstr ""
+
+#: dialogs.py:131 dialogs.py:200 dialogs.py:497
+msgid "OK"
+msgstr ""
+
+#: dialogs.py:132 dialogs.py:201 dialogs.py:314
+msgid "Cancel"
+msgstr ""
+
+#: dialogs.py:139
+msgid "Name and URL cannot be empty."
+msgstr ""
+
+#: dialogs.py:139 dialogs.py:208
+#, fuzzy
+msgid "Input Missing"
+msgstr "Modulo mancante"
+
+#: dialogs.py:176
+msgid "Start Time (HH:MM):"
+msgstr ""
+
+#: dialogs.py:182
+#, fuzzy
+msgid "Station:"
+msgstr "Nessuna stazione"
+
+#: dialogs.py:208
+msgid "Time and station must be selected."
+msgstr ""
+
+#: dialogs.py:216
+msgid "Invalid time format. Please use HH:MM (e.g., 09:30 or 14:15)."
+msgstr ""
+
+#: dialogs.py:216
+#, fuzzy
+msgid "Format Error"
+msgstr "Errore di configurazione"
+
+#: dialogs.py:231
+#, python-brace-format
+msgid "Search Online Stations (radio-browser.info) - {app_name}"
+msgstr ""
+
+#: dialogs.py:265
+msgid "Country:"
+msgstr ""
+
+#: dialogs.py:271
+msgid "Genre:"
+msgstr ""
+
+#: dialogs.py:277
+msgid "Reset Filters"
+msgstr ""
+
+#: dialogs.py:283
+msgid "Search by Name:"
+msgstr ""
+
+#: dialogs.py:288
+msgid "Search Results"
+msgstr ""
+
+#: dialogs.py:303
+msgid "Please enter search term or use filters."
+msgstr ""
+
+#: dialogs.py:313
+#, fuzzy
+msgid "Add Selected Station"
+msgstr "Aggiungi nuova stazione"
+
+#: dialogs.py:327 dialogs.py:341 dialogs.py:377 dialogs.py:378
+msgid "All Countries"
+msgstr ""
+
+#: dialogs.py:340
+msgid "Error loading country list: {}"
+msgstr ""
+
+#: dialogs.py:353 dialogs.py:361 dialogs.py:379 dialogs.py:380 dialogs.py:388
+msgid "All Genres"
+msgstr ""
+
+#: dialogs.py:360
+msgid "Error loading genre list: {}"
+msgstr ""
+
+#: dialogs.py:390
+#, fuzzy
+msgid "Searching for stations..."
+msgstr "Cerca stazioni online..."
+
+#: dialogs.py:400
+#, fuzzy
+msgid "The 'requests' module is not loaded. Online search is not possible."
+msgstr ""
+"Il modulo 'requests' è necessario per la ricerca online.\n"
+"Si prega di installare: pip install requests"
+
+#: dialogs.py:401
+msgid "Error: 'requests' module missing."
+msgstr ""
+
+#: dialogs.py:420
+msgid "Error during API request: {}"
+msgstr ""
+
+#: dialogs.py:420 dialogs.py:423
+#, fuzzy
+msgid "API Error"
+msgstr "Errore"
+
+#: dialogs.py:421
+msgid "Error during API request."
+msgstr ""
+
+#: dialogs.py:423
+msgid "Error processing API response."
+msgstr ""
+
+#: dialogs.py:424
+msgid "Error: Invalid API response."
+msgstr ""
+
+#: dialogs.py:430
+#, fuzzy
+msgid "No stations found for the current filters."
+msgstr "Nessuna stazione disponibile per la programmazione."
+
+#: dialogs.py:434
+#, fuzzy
+msgid "Unknown Station"
+msgstr "Nessuna stazione"
+
+#: dialogs.py:445
+#, fuzzy
+msgid "{} stations found."
+msgstr "Nessuna stazione configurata."
+
+#: dialogs.py:450
+#, fuzzy
+msgid "Please select a station from the results list first."
+msgstr "Si prega di selezionare prima una stazione dall'elenco."
+
+

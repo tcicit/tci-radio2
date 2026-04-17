@@ -1,0 +1,72 @@
+{
+    "radio_stations": {
+        "SRF 4 News": {
+            "url": "http://stream.srg-ssr.ch/m/drs4news/mp3_128",
+            "homepage": "http://www.srf.ch/radio-srf-4-news"
+        },
+        "American Roots Radio": {
+            "url": "http://cast1.torontocast.com:2300/stream",
+            "homepage": "https://www.americanrootsradio.com/"
+        },
+        "Radio24": {
+            "url": "https://chmedia.streamabc.net/79-r24-mp3-192-6659699?sABC=68244ns5%230%23q7s809s74070n543n7p5213q6qr39235%23qverpg&aw_0_1st.playerid=direct&amsparams=playerid:direct;skey:1747208949",
+            "homepage": "https://www.radio24.ch/"
+        },
+        "Radio SRF 1 Regionaljournal Graub\u00fcnden": {
+            "url": "http://stream.srg-ssr.ch/m/regi_gr/mp3_128",
+            "homepage": "https://www.srf.ch/radio-srf-1/"
+        },
+        "Radio Swiss Pop": {
+            "url": "http://stream.srg-ssr.ch/m/rsp/mp3_128",
+            "homepage": "http://www.radioswisspop.ch/"
+        },
+        "Radio Swiss Jazz": {
+            "url": "http://stream.srg-ssr.ch/m/rsj/mp3_128",
+            "homepage": "http://www.radioswissjazz.ch/"
+        },
+        "Jazz Radio Blues": {
+            "url": "http://jazzblues.ice.infomaniak.ch/jazzblues-high.mp3",
+            "homepage": "http://www.jazzradio.fr/radio/webradio/3/blues"
+        },
+        "Jazz Radio Classic Jazz": {
+            "url": "http://jazz-wr01.ice.infomaniak.ch/jazz-wr01-128.mp3",
+            "homepage": "http://www.jazzradio.fr/radio/webradio/7/classic-jazz"
+        },
+        "Jazz Radio Groove": {
+            "url": "http://jazz-wr08.ice.infomaniak.ch/jazz-wr08-128.mp3",
+            "homepage": "http://www.jazzradio.fr/radio/webradio/15/groove"
+        },
+        "1.FM - Classic Country Radio": {
+            "url": "http://strm112.1.fm/ccountry_mobile_mp3",
+            "homepage": "http://www.1.fm/"
+        },
+        "1.FM - Chillout Lounge Radio": {
+            "url": "http://strm112.1.fm/chilloutlounge_mobile_mp3",
+            "homepage": "https://www.1.fm/"
+        }
+    },
+    "timeschema": [
+        [
+            "00:00",
+            "Radio Swiss Pop"
+        ],
+        [
+            "12:30",
+            "Radio SRF 1 Regionaljournal Graub\u00fcnden"
+        ],
+        [
+            "13:00",
+            "Radio Swiss Pop"
+        ],
+        [
+            "16:00",
+            "Radio SRF 1 Regionaljournal Graub\u00fcnden"
+        ],
+        [
+            "18:45",
+            "Radio Swiss Pop"
+        ]
+    ],
+    "current_theme": "litera",
+    "selected_language": "de"
+}

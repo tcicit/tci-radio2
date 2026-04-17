@@ -1,0 +1,6 @@
+ttkbootstrap
+requests
+python-mpv
+schedule
+markdown
+tkinterhtml

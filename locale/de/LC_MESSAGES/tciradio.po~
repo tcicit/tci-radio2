@@ -1,0 +1,373 @@
+# German translations for tci-radio package.
+# Copyright (C) 2025 THE tci-radio'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the tci-radio package.
+# tci <tcicit@gmail.com>, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: tci-radio 2\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-05-13 14:40+0200\n"
+"PO-Revision-Date: 2025-05-13 14:45+0200\n"
+"Last-Translator: tci <tcicit@gmail.com>\n"
+"Language-Team: German <translation-team-de@lists.sourceforge.net>\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: tci_radio_gui.py:72 tci_radio_gui.py:78 tci_radio_gui.py:495
+msgid "Error"
+msgstr "Fehler"
+
+#: tci_radio_gui.py:72
+msgid "ttkbootstrap not found. Please install: pip install ttkbootstrap"
+msgstr "ttkbootstrap nicht gefunden. Bitte installieren: pip install ttkbootstrap"
+
+#: tci_radio_gui.py:78
+msgid "python-mpv not found. Please install: pip install python-mpv"
+msgstr "python-mpv nicht gefunden. Bitte installieren: pip install python-mpv"
+
+#: tci_radio_gui.py:78
+msgid "Dependency Error"
+msgstr "Abhängigkeitsfehler"
+
+#: tci_radio_gui.py:84
+msgid ""
+"WARNING: 'requests' module not found. Online station search is not "
+"available. Install with: pip install requests"
+msgstr "WARNUNG: Modul 'requests' nicht gefunden. Online-Sendersuche ist nicht verfügbar. Installieren mit: pip install requests"
+
+#: tci_radio_gui.py:113
+#, python-brace-format
+msgid "Note: Icon file not found at {path}. Default icon will be used."
+msgstr "Hinweis: Icon-Datei nicht unter {path} gefunden. Standard-Icon wird verwendet."
+
+#: tci_radio_gui.py:115
+#, python-brace-format
+msgid "Error loading icon: {error}. Default icon will be used."
+msgstr "Fehler beim Laden des Icons: {error}. Standard-Icon wird verwendet."
+
+#: tci_radio_gui.py:168
+msgid "Radio Stations"
+msgstr "Radiosender"
+
+#: tci_radio_gui.py:176 tci_radio_gui.py:189
+msgid "Add"
+msgstr "Hinzufügen"
+
+#: tci_radio_gui.py:177 tci_radio_gui.py:190
+msgid "Edit"
+msgstr "Bearbeiten"
+
+#: tci_radio_gui.py:178 tci_radio_gui.py:191
+msgid "Delete"
+msgstr "Löschen"
+
+#: tci_radio_gui.py:181
+msgid "Schedule"
+msgstr "Zeitplan"
+
+#: tci_radio_gui.py:194
+msgid "Controls"
+msgstr "Steuerung"
+
+#: tci_radio_gui.py:197
+msgid "Start/Resume Schedule"
+msgstr "Zeitplan starten/fortsetzen"
+
+#: tci_radio_gui.py:198
+msgid "Play Selected Station Manually"
+msgstr "Ausgewählten Sender manuell abspielen"
+
+#: tci_radio_gui.py:199
+msgid "Stop Radio"
+msgstr "Radio stoppen"
+
+#: tci_radio_gui.py:200 tci_radio_gui.py:229 tci_radio_gui.py:624
+msgid "Exit"
+msgstr "Beenden"
+
+#: tci_radio_gui.py:205
+msgid "Volume:"
+msgstr "Lautstärke:"
+
+#: tci_radio_gui.py:216
+msgid "Ready."
+msgstr "Bereit."
+
+#: tci_radio_gui.py:226
+msgid "File"
+msgstr "Datei"
+
+#: tci_radio_gui.py:227
+msgid "Search Online Stations..."
+msgstr "Online-Sender suchen..."
+
+#: tci_radio_gui.py:233
+msgid "View"
+msgstr "Ansicht"
+
+#: tci_radio_gui.py:235
+msgid "Theme"
+msgstr "Thema"
+
+#: tci_radio_gui.py:243
+msgid "Help"
+msgstr "Hilfe"
+
+#: tci_radio_gui.py:244
+msgid "Instructions"
+msgstr "Anleitung"
+
+#: tci_radio_gui.py:245 tci_radio_gui.py:248
+#, python-brace-format
+msgid "About {0}"
+msgstr "Über {0}"
+
+#: tci_radio_gui.py:251
+msgid "Help / Instructions"
+msgstr "Hilfe / Anleitung"
+
+#: tci_radio_gui.py:254
+#, python-brace-format
+msgid "Switching theme to: {theme}"
+msgstr "Wechsle Thema zu: {theme}"
+
+#: tci_radio_gui.py:271
+#, python-brace-format
+msgid "Error reading {file}. Default values will be used."
+msgstr "Fehler beim Lesen von {file}. Standardwerte werden verwendet."
+
+#: tci_radio_gui.py:271
+msgid "Configuration Error"
+msgstr "Konfigurationsfehler"
+
+#: tci_radio_gui.py:302
+#, python-brace-format
+msgid ""
+"Could not save configuration to {file}.\n"
+"{error}"
+msgstr "Konfiguration konnte nicht in {file} gespeichert werden.\n{error}"
+
+#: tci_radio_gui.py:302
+msgid "Save Error"
+msgstr "Speicherfehler"
+
+#: tci_radio_gui.py:310
+msgid "Add New Station"
+msgstr "Neuen Sender hinzufügen"
+
+#: tci_radio_gui.py:315 tci_radio_gui.py:332 tci_radio_gui.py:350
+#, python-brace-format
+msgid "A station named '{name}' already exists."
+msgstr "Ein Sender mit dem Namen '{name}' existiert bereits."
+
+#: tci_radio_gui.py:315 tci_radio_gui.py:332 tci_radio_gui.py:350
+msgid "Already Exists"
+msgstr "Existiert bereits"
+
+#: tci_radio_gui.py:324
+msgid ""
+"The 'requests' module is required for online search.\n"
+"Please install: pip install requests"
+msgstr "Das Modul 'requests' wird für die Online-Suche benötigt.\nBitte installieren: pip install requests"
+
+#: tci_radio_gui.py:324
+msgid "Module Missing"
+msgstr "Modul fehlt"
+
+#: tci_radio_gui.py:344
+msgid "Edit Station"
+msgstr "Sender bearbeiten"
+
+#: tci_radio_gui.py:372
+#, python-brace-format
+msgid ""
+"Really delete station '{name}'?\n"
+"This will also remove all schedule entries for this station."
+msgstr "Sender '{name}' wirklich löschen?\nDadurch werden auch alle Zeitplaneinträge für diesen Sender entfernt."
+
+#: tci_radio_gui.py:373 tci_radio_gui.py:458
+msgid "Confirm Delete"
+msgstr "Löschen bestätigen"
+
+#: tci_radio_gui.py:395
+msgid "Please add radio stations first."
+msgstr "Bitte fügen Sie zuerst Radiosender hinzu."
+
+#: tci_radio_gui.py:395 tci_radio_gui.py:401 tci_radio_gui.py:467
+msgid "No Stations"
+msgstr "Keine Sender"
+
+#: tci_radio_gui.py:401
+msgid "No stations available for the schedule."
+msgstr "Keine Sender für den Zeitplan verfügbar."
+
+#: tci_radio_gui.py:404
+msgid "Add New Schedule Entry"
+msgstr "Neuen Zeitplaneintrag hinzufügen"
+
+#: tci_radio_gui.py:425
+msgid "Error: Selection is not in sync with schedule data."
+msgstr "Fehler: Auswahl ist nicht synchron mit den Zeitplandaten."
+
+#: tci_radio_gui.py:425
+msgid "Synchronization Error"
+msgstr "Synchronisationsfehler"
+
+#: tci_radio_gui.py:433
+msgid "Edit Schedule Entry"
+msgstr "Zeitplaneintrag bearbeiten"
+
+#: tci_radio_gui.py:457
+#, python-brace-format
+msgid "Really delete schedule entry '{entry}'?"
+msgstr "Zeitplaneintrag '{entry}' wirklich löschen?"
+
+#: tci_radio_gui.py:467
+msgid "No stations configured. Please add stations first."
+msgstr "Keine Sender konfiguriert. Bitte fügen Sie zuerst Sender hinzu."
+
+#: tci_radio_gui.py:470
+msgid "No schedule configured. No station can be started automatically."
+msgstr "Kein Zeitplan konfiguriert. Kein Sender kann automatisch gestartet werden."
+
+#: tci_radio_gui.py:470
+msgid "No Schedule"
+msgstr "Kein Zeitplan"
+
+#: tci_radio_gui.py:478
+#, python-brace-format
+msgid "Scheduled playback started with: {station}"
+msgstr "Geplante Wiedergabe gestartet mit: {station}"
+
+#: tci_radio_gui.py:480
+msgid "No scheduled station for current time. Schedule is active."
+msgstr "Kein geplanter Sender für die aktuelle Zeit. Zeitplan ist aktiv."
+
+#: tci_radio_gui.py:488
+msgid "Please select a station from the list first."
+msgstr "Bitte wählen Sie zuerst einen Sender aus der Liste aus."
+
+#: tci_radio_gui.py:488
+msgid "No Selection"
+msgstr "Keine Auswahl"
+
+#: tci_radio_gui.py:495
+#, python-brace-format
+msgid "URL for station '{name}' not found."
+msgstr "URL für Sender '{name}' nicht gefunden."
+
+#: tci_radio_gui.py:522
+msgid "Radio stopped. Scheduled playback is now inactive."
+msgstr "Radio gestoppt. Geplante Wiedergabe ist jetzt inaktiv."
+
+#: tci_radio_gui.py:528
+#, python-brace-format
+msgid "Scheduler: Time for {station}, but scheduled playback is inactive."
+msgstr "Planer: Zeit für {station}, aber geplante Wiedergabe ist inaktiv."
+
+#: tci_radio_gui.py:529
+#, python-brace-format
+msgid "Time for '{station}'. Press 'Start/Resume Schedule'."
+msgstr "Zeit für '{station}'. Drücken Sie 'Zeitplan starten/fortsetzen'."
+
+#: tci_radio_gui.py:532
+#, python-brace-format
+msgid "Scheduler: Switching to {station}"
+msgstr "Planer: Wechsle zu {station}"
+
+#: tci_radio_gui.py:534
+#, python-brace-format
+msgid "Automatically started: {station}"
+msgstr "Automatisch gestartet: {station}"
+
+#: tci_radio_gui.py:543
+msgid ""
+"INFO: apply_schedule_and_start_initial_station_safely: Application was "
+"already closed."
+msgstr "INFO: apply_schedule_and_start_initial_station_safely: Anwendung wurde bereits geschlossen."
+
+#: tci_radio_gui.py:553
+#, python-brace-format
+msgid ""
+"WARNING: Station '{station}' in schedule not found in station list. Entry "
+"'{time} - {station}' will be skipped."
+msgstr "WARNUNG: Sender '{station}' im Zeitplan nicht in der Senderliste gefunden. Eintrag '{time} - {station}' wird übersprungen."
+
+#: tci_radio_gui.py:571
+#, python-brace-format
+msgid ""
+"Invalid time format '{time}' for station '{station}'. Entry will be skipped."
+msgstr "Ungültiges Zeitformat '{time}' für Sender '{station}'. Eintrag wird übersprungen."
+
+#: tci_radio_gui.py:575
+#, python-brace-format
+msgid ""
+"Error scheduling '{time}' for station '{station}': {error}. Entry will be "
+"skipped."
+msgstr "Fehler beim Planen von '{time}' für Sender '{station}': {error}. Eintrag wird übersprungen."
+
+#: tci_radio_gui.py:579
+#, python-brace-format
+msgid ""
+"Unexpected error processing schedule entry '{time} - {station}': {error}. "
+"Entry will be skipped."
+msgstr "Unerwarteter Fehler bei der Verarbeitung des Zeitplaneintrags '{time} - {station}': {error}. Eintrag wird übersprungen."
+
+#: tci_radio_gui.py:586
+msgid ""
+"Some schedule entries could not be loaded due to errors:\n"
+"\n"
+msgstr "Einige Zeitplaneinträge konnten aufgrund von Fehlern nicht geladen werden:\n\n"
+
+#: tci_radio_gui.py:588
+msgid ""
+"\n"
+"\n"
+"Please correct these entries in the schedule editor."
+msgstr "\n\nBitte korrigieren Sie diese Einträge im Zeitplan-Editor."
+
+#: tci_radio_gui.py:589
+msgid "Errors in Schedule"
+msgstr "Fehler im Zeitplan"
+
+#: tci_radio_gui.py:595
+msgid "No stations configured."
+msgstr "Keine Sender konfiguriert."
+
+#: tci_radio_gui.py:597
+msgid "No schedule. Manual playback or schedule creation required."
+msgstr "Kein Zeitplan. Manuelle Wiedergabe oder Erstellung eines Zeitplans erforderlich."
+
+#: tci_radio_gui.py:599
+msgid "Schedule contains no valid entries. Please correct."
+msgstr "Zeitplan enthält keine gültigen Einträge. Bitte korrigieren."
+
+#: tci_radio_gui.py:601
+msgid ""
+"No valid schedule entries. Manual playback or schedule creation required."
+msgstr "Keine gültigen Zeitplaneinträge. Manuelle Wiedergabe oder Erstellung eines Zeitplans erforderlich."
+
+#: tci_radio_gui.py:605
+#, python-brace-format
+msgid "Ready. '{station}' would play. Press 'Start/Resume Schedule'."
+msgstr "Bereit. '{station}' würde spielen. Drücken Sie 'Zeitplan starten/fortsetzen'."
+
+#: tci_radio_gui.py:607
+msgid "Schedule loaded. Press 'Start/Resume Schedule'."
+msgstr "Zeitplan geladen. Drücken Sie 'Zeitplan starten/fortsetzen'."
+
+#: tci_radio_gui.py:614
+msgid "Scheduler thread terminated."
+msgstr "Planer-Thread beendet."
+
+#: tci_radio_gui.py:621
+msgid "Scheduler thread started."
+msgstr "Planer-Thread gestartet."
+
+#: tci_radio_gui.py:624
+msgid "Do you really want to exit the radio?"
+msgstr "Möchten Sie das Radio wirklich beenden?"
