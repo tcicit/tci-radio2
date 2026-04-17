@@ -2,6 +2,8 @@
 
 TCI Radio Player is a desktop application for playing internet radio streams and managing a list of stations as well as a schedule.
 
+![screenshot](screenshot.png)
+
 ## Features
 
 *   Playing internet radio streams (via MPV)
