@@ -26,8 +26,8 @@ TCI Radio Player is a desktop application for playing internet radio streams and
 
 1.  Clone this repository:
     ```bash
-    git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY_NAME.git
-    cd YOUR_REPOSITORY_NAME
+    git clone https://github.com/tcicit/tci-radio2.git
+    cd tci-radio2
     ```
 2.  (Optional, but recommended) Create and activate a virtual environment:
     ```bash
